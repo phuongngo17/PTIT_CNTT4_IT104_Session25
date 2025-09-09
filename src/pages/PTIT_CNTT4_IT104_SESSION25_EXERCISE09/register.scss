@@ -1,0 +1,68 @@
+.form-box {
+    max-width: 400px;
+    overflow: hidden;
+    border-radius: 16px;
+    color: #010101;
+
+    .container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        padding: 32px 24px 24px;
+        gap: 16px;
+
+        h1 {
+            text-align: center;
+        }
+
+        .form-container {
+            overflow: hidden;
+            border-radius: 8px;
+
+            margin: 1rem 0 .5rem;
+            width: 100%;
+        }
+
+        input {
+            width: 90%;
+            font-size: .9rem;
+            padding: 8px 15px;
+        }
+
+        button {
+            background-color: #0066ff;
+            color: #fff;
+            border: 0;
+            border-radius: 24px;
+            padding: 10px 16px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color .3s ease;
+        }
+
+        button:hover {
+            background-color: #005ce6;
+        }
+
+        .form-section {
+            padding: 16px;
+            font-size: .85rem;
+            text-align: center;
+        }
+
+        .form-section a {
+            font-weight: bold;
+            color: gray;
+            transition: color .3s ease;
+            text-decoration: none;
+        }
+
+        .form-section a:hover {
+            color: #005ce6;
+            text-decoration: underline;
+        }
+    }
+
+
+}
